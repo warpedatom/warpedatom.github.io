@@ -3,7 +3,7 @@ layout: page
 title: Resources
 permalink: /resources/
 description: "Curated red team, malware analysis, and detection engineering resources - tools, references, and reading lists."
-last_modified_at: 2026-08-03
+last_modified_at: 2026-11-28
 ---
 
 # Resources
@@ -27,6 +27,9 @@ document, weighted toward things that are still maintained and still relevant.
 | [CrucibleC2](https://github.com/DragoQCC/CrucibleC2) | C# command-and-control framework |
 | [C2-Tool-Collection](https://github.com/outflanknl/C2-Tool-Collection) | BOFs and tools that integrate with Cobalt Strike and other C2s |
 | [Awesome-CobaltStrike](https://github.com/zer0yu/Awesome-CobaltStrike) | Curated index of Cobalt Strike resources, kits, and BOFs |
+| [Mythic](https://github.com/its-a-feature/Mythic) | Plugin-based, multi-agent C2 framework with a web UI and containerized profiles |
+| [Empire](https://github.com/BC-SECURITY/Empire) | PowerShell and Python post-exploitation C2 (BC-SECURITY fork) |
+| [AdaptixC2](https://github.com/Adaptix-Framework/AdaptixC2) | Extensible open-source C2 with a Qt operator GUI and BOF support |
 
 ## Post-Exploitation & Lateral Movement
 
@@ -42,13 +45,15 @@ document, weighted toward things that are still maintained and still relevant.
 | [PowerShell-Suite](https://github.com/FuzzySecurity/PowerShell-Suite) | FuzzySec's grab-bag of offensive PowerShell utilities |
 | [StandIn](https://github.com/FuzzySecurity/StandIn) | Small .NET AD post-exploitation toolkit |
 | [SharpStay](https://github.com/0xthirteen/SharpStay) | .NET persistence installer |
+| [Coercer](https://github.com/p0dalirius/Coercer) | Coerce Windows authentication via MS-RPRN, MS-EFSR, and other RPC methods |
+| [RunasCs](https://github.com/antonioCoco/RunasCs) | Run commands as another user from the command line with explicit credentials |
 
 ## Active Directory & Kerberos
 
 | Tool / Resource | Purpose |
 |-----------------|---------|
 | [BloodHound](https://github.com/SpecterOps/BloodHound) | Graph-based AD/Entra attack-path mapping (Community Edition) |
-| [SharpHound](https://github.com/BloodHoundAD/SharpHound) | BloodHound data collector for AD environments |
+| [SharpHound](https://github.com/SpecterOps/SharpHound) | BloodHound data collector for AD environments |
 | [RustHound-CE](https://github.com/g0h4n/RustHound-CE) | Fast Rust BloodHound CE ingestor |
 | [BloodHound.py](https://github.com/dirkjanm/BloodHound.py) | Python BloodHound ingestor for non-Windows collection |
 | [bloodyAD](https://github.com/CravateRouge/bloodyAD) | AD privilege-escalation framework operating over LDAP |
@@ -66,6 +71,13 @@ document, weighted toward things that are still maintained and still relevant.
 | [ROADtools](https://github.com/dirkjanm/ROADtools) | Azure AD / Entra offensive and defensive tooling |
 | [PingCastle](https://github.com/netwrix/pingcastle) | Fast AD security posture assessment and reporting |
 | [Group3r](https://github.com/Group3r/Group3r) | Find vulnerabilities in AD Group Policy |
+| [sccmhunter](https://github.com/garrettfoster13/sccmhunter) | Enumerate and attack Microsoft SCCM/MECM deployments |
+| [SOAPHound](https://github.com/FalconForceTeam/SOAPHound) | Collect BloodHound data over AD Web Services (ADWS) to sidestep LDAP-based detections |
+| [PassTheCert](https://github.com/AlmondOffSec/PassTheCert) | Authenticate to LDAP with a certificate for AD CS abuse paths |
+| [GPOddity](https://github.com/synacktiv/GPOddity) | Weaponize Group Policy Object modification for lateral movement |
+| [targetedKerberoast](https://github.com/ShutdownRepo/targetedKerberoast) | Kerberoast accounts by temporarily setting an SPN where you hold write access |
+| [NoiseHound](https://github.com/warpedatom/NoiseHound) | Detection-aware BloodHound attack-path scoring for choosing the quietest route to an objective |
+| [DeadAir](https://github.com/warpedatom/DeadAir) | Native Rust engine behind NoiseHound for noise-weighted attack-path solving |
 | [The Hacker Recipes](https://www.thehacker.recipes/) | Comprehensive AD attack playbook |
 | [InternalAllTheThings](https://github.com/swisskyrepo/InternalAllTheThings) | AD and internal pentest cheatsheets |
 | [AD Exploitation Cheat Sheet](https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet) | Common AD enumeration and attack methods |
@@ -85,6 +97,10 @@ document, weighted toward things that are still maintained and still relevant.
 | [SharpKatz](https://github.com/b4rtik/SharpKatz) | C# port of Mimikatz logonpasswords, ekeys, and DCSync |
 | [ChromeKatz](https://github.com/Meckazin/ChromeKatz) | Dump cookies and credentials from Chrome/Edge process memory |
 | [DumpBrowserSecrets](https://github.com/Maldev-Academy/DumpBrowserSecrets) | Extract browser tokens, cookies, and saved credentials |
+| [Mimikatz](https://github.com/gentilkiwi/mimikatz) | The reference tool for extracting Windows credentials, tickets, and secrets |
+| [LaZagne](https://github.com/AlessandroZ/LaZagne) | Recover stored credentials from a wide range of local applications |
+| [Snaffler](https://github.com/SnaffCon/Snaffler) | Hunt file shares for credentials, keys, and other sensitive content |
+| [MANSPIDER](https://github.com/blacklanternsecurity/MANSPIDER) | Spider SMB shares across a network for secrets by keyword and file type |
 | [hashcat](https://github.com/hashcat/hashcat) | World's fastest password-recovery / hash-cracking utility |
 | [hate_crack](https://github.com/trustedsec/hate_crack) | Automates cracking methodologies through Hashcat |
 | [SecLists](https://github.com/danielmiessler/SecLists) | The security tester's companion collection of wordlists |
@@ -111,6 +127,8 @@ document, weighted toward things that are still maintained and still relevant.
 | [coffee](https://github.com/hakaioffsec/coffee) | COFF/BOF loader written in Rust |
 | [InlineExecute-Assembly](https://github.com/anthemtotheego/InlineExecute-Assembly) | Run .NET assemblies inside the Beacon process via BOF |
 | [BOF.NET](https://github.com/CCob/BOF.NET) | .NET runtime for Cobalt Strike Beacon Object Files |
+| [Donut](https://github.com/TheWover/donut) | Generate position-independent shellcode from PE, .NET, and script payloads |
+| [EDRSandblast](https://github.com/wavestone-cdt/EDRSandblast) | Abuse a vulnerable driver to blind EDR by removing kernel notification callbacks |
 
 ## Reverse Engineering & Malware Analysis
 
@@ -134,6 +152,11 @@ document, weighted toward things that are still maintained and still relevant.
 | [System Informer](https://github.com/winsiderss/systeminformer) | Deep process, memory, and handle inspection (formerly Process Hacker) |
 | [phnt](https://github.com/winsiderss/phnt) | Native API header set for Windows internals work |
 | [mal_unpack](https://github.com/hasherezade/mal_unpack) | Dynamic unpacker built on pe-sieve |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | NSA's full-featured software reverse-engineering suite and decompiler |
+| [Cutter](https://github.com/rizinorg/cutter) | Free reverse-engineering GUI built on the Rizin framework |
+| [dnSpyEx](https://github.com/dnSpyEx/dnSpy) | Maintained .NET assembly debugger and decompiler for analysing managed malware |
+| [FLARE-VM](https://github.com/mandiant/flare-vm) | Windows-based reverse-engineering and malware-analysis VM distribution |
+| [Qiling](https://github.com/qilingframework/qiling) | Advanced binary emulation framework built on Unicorn |
 | [PE Format (MS Docs)](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format) | Official PE specification |
 
 ## Privilege Escalation
@@ -157,18 +180,26 @@ document, weighted toward things that are still maintained and still relevant.
 | [httpx](https://github.com/projectdiscovery/httpx) | Fast, multi-purpose HTTP probing toolkit |
 | [naabu](https://github.com/projectdiscovery/naabu) | Fast, reliable port scanner |
 | [SET](https://github.com/trustedsec/social-engineer-toolkit) | The Social-Engineer Toolkit for phishing and pretext payloads |
+| [amass](https://github.com/owasp-amass/amass) | In-depth attack-surface mapping and asset/subdomain discovery |
+| [SpiderFoot](https://github.com/smicallef/spiderfoot) | Automated OSINT collection and attack-surface reconnaissance |
+| [dnsx](https://github.com/projectdiscovery/dnsx) | Fast, multipurpose DNS toolkit for resolution and record probing |
 
 ## Detection, DFIR & Threat Intel
 
 | Tool / Resource | Purpose |
 |-----------------|---------|
 | [OffsetInspect](https://github.com/warpedatom/OffsetInspect) | PowerShell toolkit for detection-boundary and static analysis |
+| [OffsetScan](https://github.com/warpedatom/OffsetScan) | Rust companion to OffsetInspect for corpus-scale static triage (PE, entropy, TLSH, YARA) |
 | [Sigma](https://github.com/SigmaHQ/sigma) | Generic, portable signature format for SIEM detection |
 | [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) | Windows system monitoring and rich event logging |
 | [Sysmon Community Guide](https://github.com/trustedsec/SysmonCommunityGuide) | TrustedSec's practical guide to Sysmon configuration |
 | [Velociraptor](https://github.com/Velocidex/velociraptor) | Endpoint visibility and collection at scale |
 | [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Sigma-based Windows event-log threat hunting and timelining |
-| [Chainsaw](https://github.com/WithSecureLabs/chainsaw) | Rapid search and hunt through Windows forensic artefacts |
+| [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | Rapid search and hunt through Windows forensic artefacts |
+| [Volatility 3](https://github.com/volatilityfoundation/volatility3) | Advanced memory-forensics framework for RAM analysis |
+| [Zeek](https://github.com/zeek/zeek) | Network security monitor for traffic analysis and logging |
+| [Wazuh](https://github.com/wazuh/wazuh) | Open-source XDR and SIEM for endpoint and log-based detection |
+| [Eric Zimmerman Tools](https://ericzimmerman.github.io/) | Essential Windows DFIR tools for registry, event-log, and artefact parsing |
 | [RedELK](https://github.com/outflanknl/RedELK) | Red team SIEM for tracking ops and blue-team activity |
 | [attack-stix-data](https://github.com/mitre-attack/attack-stix-data) | MITRE ATT&CK represented as STIX data |
 | [MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) | vx-underground's malware source archive for study |
@@ -183,6 +214,10 @@ document, weighted toward things that are still maintained and still relevant.
 | [afrog](https://github.com/zan8in/afrog) | Security tool for bug bounty, pentest, and red teaming |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Payloads and bypasses for web app security and CTFs |
 | [ysoserial.net](https://github.com/pwntester/ysoserial.net) | Deserialization payload generator for .NET formatters |
+| [sqlmap](https://github.com/sqlmapproject/sqlmap) | Automated SQL injection detection and exploitation |
+| [ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer for content discovery and parameter brute forcing |
+| [katana](https://github.com/projectdiscovery/katana) | Next-generation crawling and spidering framework |
+| [feroxbuster](https://github.com/epi052/feroxbuster) | Fast, recursive content-discovery tool written in Rust |
 
 ## Standards & Frameworks
 
